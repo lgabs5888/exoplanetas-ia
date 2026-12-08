@@ -8,6 +8,9 @@ models/*
 !docs/*.csv
 *.zip
 
+# Archivos de carga generados por scripts/dividir_datos.py (pesados)
+datos_carga/
+
 # Python
 __pycache__/
 *.py[cod]

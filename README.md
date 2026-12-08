@@ -40,12 +40,12 @@ exoplanetas-ia/
 | 1. Comprensión del negocio y de los datos | 10 nov | Completa |
 | 2. Preparación de datos | 11 – 13 nov | Completa |
 | 3. Ingeniería del modelo | 14 – 17 nov | Completa: XGBoost con profundidad 2, AP 0,74 en validación cruzada |
-| 4. Evaluación del modelo | 18 – 19 nov | Completa: recall 0,80, precisión 0,67 y F1 0,73 en exoTest |
-| 5. Despliegue: backend, API REST y frontend | 19 – 21 nov | En [exoplanetas-api](https://github.com/lgabs5888/exoplanetas-api) y [exoplanetas-web](https://github.com/lgabs5888/exoplanetas-web) |
-| 6. Monitoreo y mantenimiento | 21 – 22 nov | En exoplanetas-api: historial, métricas en uso, reentrenamiento y rollback |
-| Presentación | 23 nov | Pendiente |
+| 4. Evaluación del modelo | 18 nov | Completa: recall 0,80, precisión 0,67 y F1 0,73 en exoTest |
+| 5. Despliegue: backend y API REST (19), frontend (20) | 19 – 20 nov | En [exoplanetas-api](https://github.com/lgabs5888/exoplanetas-api) y [exoplanetas-web](https://github.com/lgabs5888/exoplanetas-web) |
+| 6. Monitoreo y mantenimiento | 21 nov | En exoplanetas-api: historial, métricas en uso, reentrenamiento y rollback |
+| Cierre: documentación, ensayo y presentación | 22 – 23 nov | Presentación el 23 nov |
 
-El detalle está en [docs/cronograma.md](docs/cronograma.md).
+Las fases son secuenciales y no comparten días. El detalle está en [docs/cronograma.md](docs/cronograma.md).
 
 ## Notebooks
 
